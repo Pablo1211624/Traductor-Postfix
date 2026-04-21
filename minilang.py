@@ -30,7 +30,7 @@ t_NUM = r'[0-9]+'
 t_ignore = r'\t'
 
 def t_errores(t):
-    print(f"Caracter invalido: {f.value[0]}")
+    print(f"Caracter invalido: {t.value[0]}")
     t.lexer.skip(1)
 
 lexer = lex.lex()
